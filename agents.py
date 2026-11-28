@@ -15,7 +15,7 @@ llm = LLM(
     model="openai/nvidia/nemotron-3.5-super-vl-120b-a12b",
     api_key=nvidia_api_key,
     base_url="https://integrate.api.nvidia.com/v1",
-    max_tokens=1500
+    max_tokens=1500,
     extra_body={
         "chat_template_kwargs": {
             "enable_thinking": False}
