@@ -18,7 +18,8 @@ llm = LLM(
     max_tokens=1500
     extra_body={
         "chat_template_kwargs": {
-            "enable_thinking": False
+            "enable_thinking": False}
+}
 )
 
 problem_agent = Agent(
